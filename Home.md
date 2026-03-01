@@ -42,10 +42,6 @@ A modern, customizable WordPress portfolio theme with extensive customization op
 
 This theme is released under the [MIT License](https://github.com/AleesJaved/Aleejaved.com-wordpress-theme/blob/main/LICENSE).
 
-## 🤝 Contributing
-
-Contributions are welcome! Please read the [Contributing Guidelines](Contributing) for details.
-
 ## 📞 Support
 
 - 📧 Create an [issue](https://github.com/AleesJaved/Aleejaved.com-wordpress-theme/issues) for bugs
